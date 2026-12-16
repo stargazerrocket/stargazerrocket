@@ -1,14 +1,11 @@
 <div align="center">
-
   <table>
     <tr>
       <td>
-       　　　<p>
             <div align="center">
-            <img align="center" src="https://file.garden/aYityv_gnxLLB07t/swordrocket.png"> <br>
+            <img align="center" src="https://files.catbox.moe/9mm2ca.png" width=220> <br>
               <br>
-          $\text{\color{#1b3566} rocket or  tracker}$
-</p>
+  hi
       </td>
     </tr>
   </table>
